@@ -1,0 +1,5 @@
+[build]
+  command = "npm run build"
+
+[env]
+  REACT_APP_API_URL = "https://YOUR_BACKEND_URL"
